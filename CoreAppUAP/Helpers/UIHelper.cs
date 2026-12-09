@@ -2,7 +2,6 @@
 using System.Threading;
 using System.Threading.Tasks;
 using Windows.ApplicationModel;
-using Windows.UI.Core;
 
 namespace CoreAppUAP.Helpers
 {

@@ -11,7 +11,7 @@
     <PublishAot>true</PublishAot>
     <PublishProfile>win-$(Platform).pubxml</PublishProfile>
     <RuntimeIdentifiers>win-x86;win-x64;win-arm64</RuntimeIdentifiers>
-    <TargetFramework>net10.0-windows10.0.26100.0</TargetFramework>
+    <TargetFramework>net11.0-windows10.0.26100.0</TargetFramework>
     <TargetPlatformMinVersion>10.0.14393.0</TargetPlatformMinVersion>
     <UseUwp>true</UseUwp>
     <VersionPrefix>0.0.1</VersionPrefix>
@@ -20,13 +20,14 @@
   <PropertyGroup>
     <AddMicrosoftVCLibsSDKReference>false</AddMicrosoftVCLibsSDKReference>
     <EnableAppxWindowsUniversalTargetDeviceFamilyItem>false</EnableAppxWindowsUniversalTargetDeviceFamilyItem>
+    <MicrosoftWindowsSDKBuildToolsPackageVersion>*</MicrosoftWindowsSDKBuildToolsPackageVersion>
     <MicrosoftWindowsSDKBuildToolsMSIXPackageVersion>*</MicrosoftWindowsSDKBuildToolsMSIXPackageVersion>
   </PropertyGroup>
 
   <ItemGroup>
     <PackageReference Include="CommunityToolkit.Common" Version="8.4.2" />
     <PackageReference Include="Karambolo.Extensions.Logging.File" Version="4.1.1" />
-    <PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="10.0.13" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="11.0.1" />
   </ItemGroup>
 
   <ItemGroup>

@@ -209,13 +209,13 @@ namespace CoreAppUAP.Controls
 
         private static void OnDesiredColumnWidthChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
         {
-            var panel = (StaggeredPanel)d;
+            StaggeredPanel panel = (StaggeredPanel)d;
             panel.InvalidateMeasure();
         }
 
         private static void OnPaddingChanged(DependencyObject d, DependencyPropertyChangedEventArgs e)
         {
-            var panel = (StaggeredPanel)d;
+            StaggeredPanel panel = (StaggeredPanel)d;
             panel.InvalidateMeasure();
         }
 
